@@ -1,0 +1,1 @@
+export const SITECODE_SRC = 'SITECODE_SRC'

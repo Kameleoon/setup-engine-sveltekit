@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom styles for A/B testing components */
+.variant-a {
+  @apply bg-blue-50 border-blue-200;
+}
+
+.variant-b {
+  @apply bg-green-50 border-green-200;
+}
+
+.cta-button-a {
+  @apply bg-blue-600 hover:bg-blue-700 text-white;
+}
+
+.cta-button-b {
+  @apply bg-green-600 hover:bg-green-700 text-white;
+}

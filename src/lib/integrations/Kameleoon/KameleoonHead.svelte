@@ -11,9 +11,12 @@
   />
 
   <style id="kameleoonLoadingStyleSheet">
-    * {
-      visibility: hidden !important;
-      background-image: none !important;
+    html::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: #fff;
+      z-index: 2147483647;
     }
   </style>
 </svelte:head>
